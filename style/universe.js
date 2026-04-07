@@ -12,9 +12,9 @@ window.initUniverse = function () {
 
     // --- CÁC CÂU TIN NHẮN ---
     const messages = [
-        "Gửi cậu",
-        "1 mạnh ghép không thể thiếu",
-        "Cảm ơn đã là một phần của 12C10"
+        "Gửi cậu..",
+        "Mảnh ghép không thể thiếu",
+        "Cảm ơn vì đã là 1 phần của 12C10"
     ];
 
     function getTextPoints(text, count) {
